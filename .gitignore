@@ -1,0 +1,37 @@
+# ── Dependencies ──────────────────────────────────────────
+node_modules/
+**/node_modules/
+
+# ── Environment variables ─────────────────────────────────
+.env
+.env.local
+.env.production
+**/.env
+**/.env.local
+**/.env.production
+
+# ── Build output ──────────────────────────────────────────
+dist/
+dist-ssr/
+build/
+
+# ── Uploads directory ─────────────────────────────────────
+backend/uploads/
+
+# ── Logs ──────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+
+# ── OS files ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────
+.vscode/
+.idea/
+
+# ── Vite cache ────────────────────────────────────────────
+.vite/
+**/.vite/
